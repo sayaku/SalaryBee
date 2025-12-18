@@ -1,0 +1,19 @@
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/erb-6.0.1/ext/erb/escape
+/opt/homebrew/opt/ruby/bin/ruby extconf.rb
+checking for rb_ext_ractor_safe() in ruby.h... yes
+creating Makefile
+
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/erb-6.0.1/ext/erb/escape
+make -j9 DESTDIR\= sitearchdir\=./.gem.20251218-93456-vo1o19 sitelibdir\=./.gem.20251218-93456-vo1o19 clean
+
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/erb-6.0.1/ext/erb/escape
+make -j9 DESTDIR\= sitearchdir\=./.gem.20251218-93456-vo1o19 sitelibdir\=./.gem.20251218-93456-vo1o19
+compiling escape.c
+linking shared-object erb/escape.bundle
+
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/erb-6.0.1/ext/erb/escape
+make -j9 DESTDIR\= sitearchdir\=./.gem.20251218-93456-vo1o19 sitelibdir\=./.gem.20251218-93456-vo1o19 install
+/usr/bin/install -c -m 0755 escape.bundle ./.gem.20251218-93456-vo1o19/erb
+
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/erb-6.0.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251218-93456-vo1o19 sitelibdir\=./.gem.20251218-93456-vo1o19 clean

@@ -1,0 +1,19 @@
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+/opt/homebrew/opt/ruby/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make -j9 DESTDIR\= sitearchdir\=./.gem.20251218-93456-od7ys9 sitelibdir\=./.gem.20251218-93456-od7ys9 clean
+
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make -j9 DESTDIR\= sitearchdir\=./.gem.20251218-93456-od7ys9 sitelibdir\=./.gem.20251218-93456-od7ys9
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.bundle
+
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make -j9 DESTDIR\= sitearchdir\=./.gem.20251218-93456-od7ys9 sitelibdir\=./.gem.20251218-93456-od7ys9 install
+/usr/bin/install -c -m 0755 debug.bundle ./.gem.20251218-93456-od7ys9/debug
+
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251218-93456-od7ys9 sitelibdir\=./.gem.20251218-93456-od7ys9 clean

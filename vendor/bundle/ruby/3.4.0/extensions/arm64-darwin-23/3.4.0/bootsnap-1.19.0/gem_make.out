@@ -1,0 +1,22 @@
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.19.0/ext/bootsnap
+/opt/homebrew/opt/ruby/bin/ruby extconf.rb
+checking for fdatasync() in unistd.h... yes
+checking for whether -D_GNU_SOURCE is accepted as CPPFLAGS... yes
+checking for whether -O3 is accepted as CFLAGS... yes
+checking for whether -std=c99 is accepted as CFLAGS... yes
+creating Makefile
+
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.19.0/ext/bootsnap
+make -j9 DESTDIR\= sitearchdir\=./.gem.20251218-93456-oupvbp sitelibdir\=./.gem.20251218-93456-oupvbp clean
+
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.19.0/ext/bootsnap
+make -j9 DESTDIR\= sitearchdir\=./.gem.20251218-93456-oupvbp sitelibdir\=./.gem.20251218-93456-oupvbp
+compiling bootsnap.c
+linking shared-object bootsnap/bootsnap.bundle
+
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.19.0/ext/bootsnap
+make -j9 DESTDIR\= sitearchdir\=./.gem.20251218-93456-oupvbp sitelibdir\=./.gem.20251218-93456-oupvbp install
+/usr/bin/install -c -m 0755 bootsnap.bundle ./.gem.20251218-93456-oupvbp/bootsnap
+
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.19.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20251218-93456-oupvbp sitelibdir\=./.gem.20251218-93456-oupvbp clean

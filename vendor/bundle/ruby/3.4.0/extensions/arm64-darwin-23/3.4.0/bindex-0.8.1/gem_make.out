@@ -1,0 +1,18 @@
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+/opt/homebrew/opt/ruby/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make -j9 DESTDIR\= sitearchdir\=./.gem.20251218-93456-6wni07 sitelibdir\=./.gem.20251218-93456-6wni07 clean
+
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make -j9 DESTDIR\= sitearchdir\=./.gem.20251218-93456-6wni07 sitelibdir\=./.gem.20251218-93456-6wni07
+compiling cruby.c
+linking shared-object skiptrace/internal/cruby.bundle
+
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make -j9 DESTDIR\= sitearchdir\=./.gem.20251218-93456-6wni07 sitelibdir\=./.gem.20251218-93456-6wni07 install
+/usr/bin/install -c -m 0755 cruby.bundle ./.gem.20251218-93456-6wni07/skiptrace/internal
+
+current directory: /Users/sayaku/tmp/1217/SalaryBee/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251218-93456-6wni07 sitelibdir\=./.gem.20251218-93456-6wni07 clean
