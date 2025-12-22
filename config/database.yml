@@ -22,41 +22,20 @@ default: &default
 
 development:
   <<: *default
-  database: salary_bee_development
-
-  # The specified database role being used to connect to PostgreSQL.
-  # To create additional roles in PostgreSQL see `$ createuser --help`.
-  # When left blank, PostgreSQL will use the default role. This is
-  # the same name as the operating system user running Rails.
-  #username: salary_bee
-
-  # The password associated with the PostgreSQL role (username).
-  #password:
-
-  # Connect on a TCP socket. Omitted by default since the client uses a
-  # domain socket that doesn't need configuration. Windows does not have
-  # domain sockets, so uncomment these lines.
-  #host: localhost
-
-  # The TCP port the server listens on. Defaults to 5432.
-  # If your server runs on a different port number, change accordingly.
-  #port: 5432
-
-  # Schema search path. The server defaults to $user,public
-  #schema_search_path: myapp,sharedapp,public
-
-  # Minimum log levels, in increasing order:
-  #   debug5, debug4, debug3, debug2, debug1,
-  #   log, notice, warning, error, fatal, and panic
-  # Defaults to warning.
-  #min_messages: notice
+  database: <%= Rails.application.credentials.dig(:db, :database) %>
+  username: <%= Rails.application.credentials.dig(:db, :username) %>
+  password: <%= Rails.application.credentials.dig(:db, :password) %>
+  host: <%= Rails.application.credentials.dig(:db, :host) %>
 
 # Warning: The database defined as "test" will be erased and
 # re-generated from your development database when you run "rake".
 # Do not set this db to the same as development or production.
 test:
   <<: *default
-  database: salary_bee_test
+  database: <%= Rails.application.credentials.dig(:db, :database) %>
+  username: <%= Rails.application.credentials.dig(:db, :username) %>
+  password: <%= Rails.application.credentials.dig(:db, :password) %>
+  host: <%= Rails.application.credentials.dig(:db, :host) %>
 
 # As with config/credentials.yml, you never want to store sensitive information,
 # like your database password, in your source code. If your source code is
@@ -87,18 +66,19 @@ test:
 production:
   primary: &primary_production
     <<: *default
-    database: salary_bee_production
-    username: salary_bee
-    password: <%= ENV["SALARY_BEE_DATABASE_PASSWORD"] %>
+    database: <%= Rails.application.credentials.dig(:db, :database) %>
+    username: <%= Rails.application.credentials.dig(:db, :username) %>
+    password: <%= Rails.application.credentials.dig(:db, :password) %>
+    host: <%= Rails.application.credentials.dig(:db, :host) %>
   cache:
     <<: *primary_production
-    database: salary_bee_production_cache
+    database: <%= "#{Rails.application.credentials.dig(:db, :database)}_cache" %>
     migrations_paths: db/cache_migrate
   queue:
     <<: *primary_production
-    database: salary_bee_production_queue
+    database: <%= "#{Rails.application.credentials.dig(:db, :database)}_queue" %>
     migrations_paths: db/queue_migrate
   cable:
     <<: *primary_production
-    database: salary_bee_production_cable
+    database: <%= "#{Rails.application.credentials.dig(:db, :database)}_cable" %>
     migrations_paths: db/cable_migrate
